@@ -41,4 +41,5 @@ number | invariant
 21     | 10 seconds between alarm to lowering is enough time for the barrier to lower and the intersection to clear
 
 
-My FSM is *almost* equivilent to the FSM I started with. I addded one transition between the two states.
+My FSM is *almost* equivalent to the FSM I started with. I addded one transition between the two states.
+
